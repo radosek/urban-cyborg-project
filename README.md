@@ -10,6 +10,11 @@ game by Thomas Nyberg and Jonas Borgström, released under the GNU GPL v2.
 The Rust port reproduces the original frame for frame (see *Verification*) and fixes the original
 game's bugs listed in [docs/FIXES.md](docs/FIXES.md).
 
+<p align="center">
+  <img src="docs/playing-urban.jpg" width="600" alt="The author as a kid, playing URBAN on a CRT PC">
+  <br><em>Me, back in the day, playing URBAN.</em>
+</p>
+
 ## Game data
 
 This repository contains code only. The game data (graphics, levels, music) is not included.
