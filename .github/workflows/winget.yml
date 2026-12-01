@@ -9,7 +9,7 @@ jobs:
   validate:
     runs-on: windows-2025
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Validate and install the manifest
         shell: pwsh
         run: |
