@@ -36,7 +36,7 @@ jobs:
             libxcursor-dev libxi-dev libxss-dev libwayland-dev libxkbcommon-dev libgl1-mesa-dev libudev-dev
       - name: Windows build environment
         if: runner.os == 'Windows'
-        uses: TheMrMilchmann/setup-msvc-dev@v4
+        uses: TheMrMilchmann/setup-msvc-dev@b01428496a7be6ea8716337c299ffccc9fadc0c8 # v4.1.1
         with:
           arch: x64
       - name: Use Ninja for CMake on Windows
@@ -100,7 +100,7 @@ jobs:
           cd dist && sha256sum *.zip > SHA256SUMS && cat SHA256SUMS && cd ..
           f="docs/RELEASE-${GITHUB_REF_NAME#v}.md"
           if [ -f "$f" ]; then cp "$f" notes.md; else echo "URBAN ${GITHUB_REF_NAME}" > notes.md; fi
-      - uses: softprops/action-gh-release@v3
+      - uses: softprops/action-gh-release@88b783939ccdbabad21b9a37510aed7fad5f2e60 # v3.0.5
         with:
           files: |
             dist/*.zip
