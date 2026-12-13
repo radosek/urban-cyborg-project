@@ -2,8 +2,6 @@ name: winget-validate
 
 on:
   workflow_dispatch:
-  push:
-    paths: ['packaging/winget/**', '.github/workflows/winget.yml']
 
 permissions:
   contents: read
